@@ -403,6 +403,9 @@ export const translations = {
 		'home.right.description':
 			'I build frontend, backend, APIs and databases with maintainable, performance-oriented code.',
 		'home.role': 'Full-Stack Software Developer',
+		'home.role.first': 'Software',
+		'home.role.second': 'development engineer.',
+		'home.footer': 'Engineering with intention. Solutions that make a difference.',
 		'home.tagline':
 			'I turn complex processes into clear, scalable and maintainable web platforms.',
 		'home.downloadCv': 'Download CV',
@@ -410,6 +413,12 @@ export const translations = {
 		'home.scroll': 'Scroll down',
 		'about.title': 'About Me',
 		'about.subtitle': 'Who I am',
+		'about.eyebrow': 'A little about me',
+		'about.introTitle': 'The person behind the development.',
+		'about.intro':
+			'I enjoy learning from people, sharing ideas and discovering new perspectives.',
+		'about.footer':
+			'People, ideas and experiences that also form part of my story.',
 		'about.summary':
 			'Full-stack developer focused on business web solutions, with experience in frontend, backend, MySQL databases and API integration. I contribute to modular systems for personnel management and internal processes, taking care of performance, scalability and user experience.',
 		'about.detail':

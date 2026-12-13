@@ -1,0 +1,35 @@
+---
+interface Props {
+  text: string;
+  i18nKey?: string;
+}
+
+const { text, i18nKey } = Astro.props;
+---
+
+<footer class="section-footer">
+  <p data-i18n={i18nKey}>{text}</p>
+</footer>
+
+<style>
+  .section-footer {
+    width: 100%;
+    margin-top: 2.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .section-footer p {
+    margin: 0;
+    color: var(--text-color-light);
+    font-size: var(--small-font-size);
+    line-height: 1.5;
+  }
+
+  @media screen and (max-width: 520px) {
+    .section-footer {
+      margin-top: 1.75rem;
+      padding-top: 1rem;
+    }
+  }
+</style>
